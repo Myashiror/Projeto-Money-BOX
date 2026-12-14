@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 140" role="img" aria-label="Escudo de segurança MoneyBox">
+  <circle cx="80" cy="70" r="62" fill="#e6f6dc"/>
+  <path d="M80 18l42 14v30c0 30-18 50-42 60-24-10-42-30-42-60V32z" fill="#2f7d32"/>
+  <path d="M80 18l42 14v30c0 30-18 50-42 60z" fill="#1f5a1f"/>
+  <rect x="62" y="62" width="36" height="28" rx="6" fill="#ffffff"/>
+  <path d="M68 62v-8a12 12 0 0 1 24 0v8" fill="none" stroke="#ffffff" stroke-width="6"/>
+  <circle cx="80" cy="74" r="4" fill="#1f5a1f"/>
+  <rect x="78" y="74" width="4" height="9" rx="2" fill="#1f5a1f"/>
+  <path d="M118 30c4-10 12-14 22-14-4 8-10 14-22 14z" fill="#7ccf55"/>
+</svg>

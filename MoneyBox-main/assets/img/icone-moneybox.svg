@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="MoneyBox">
+  <rect width="64" height="64" rx="16" fill="#1f5a1f"/>
+  <!-- brotos -->
+  <path d="M32 30c-1-6-4-10-8-12 3 3 5 7 5 12z" fill="#9be26a"/>
+  <path d="M33 30c1-7 5-11 10-13-4 3-6 8-6 13z" fill="#9be26a"/>
+  <path d="M31 30c0-5 0-9 1-13 1 4 1 8 1 13z" fill="#c8f59f"/>
+  <!-- caixa -->
+  <path d="M16 30l16-4 16 4-16 5z" fill="#ffffff" opacity=".92"/>
+  <path d="M16 33l16 5 16-5v15l-16 6-16-6z" fill="#ffffff"/>
+  <path d="M16 36l16 5 16-5" fill="none" stroke="#1f5a1f" stroke-width="2"/>
+  <!-- cifrão -->
+  <text x="32" y="51" text-anchor="middle" font-family="Arial Black, Arial" font-weight="900" font-size="11" fill="#1f5a1f">$</text>
+</svg>

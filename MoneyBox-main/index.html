@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MoneyBox — Controle financeiro na palma da sua mão</title>
+    <meta name="description" content="MoneyBox: conta digital, cofrinhos e controle de gastos em um só app.">
+    <link rel="icon" href="assets/img/icone-moneybox.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+
+<!-- ===== Cabeçalho ===== -->
+<header class="topo" id="topo">
+    <div class="container topo-inner">
+        <a href="index.html" class="logo-link">
+            <img src="assets/img/icone-moneybox.svg" alt="">
+            <span>MONEYBOX</span>
+        </a>
+        <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">☰</button>
+        <nav id="menu" class="menu">
+            <a href="#recursos">Recursos</a>
+            <a href="#como-funciona">Como funciona</a>
+            <a href="#simulador">Simulador</a>
+            <a href="#cartao">Cartão</a>
+            <a href="#faq">Dúvidas</a>
+            <a href="login.html" class="btn btn-fantasma">Entrar</a>
+            <a href="cadastro.html" class="btn btn-primario">Cadastre-se</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <!-- ===== Hero ===== -->
+    <section class="hero">
+        <div class="container hero-inner">
+            <div class="hero-texto entrar-hero">
+                <span class="selo">🌱 Conta digital gratuita</span>
+                <h1>Controle financeiro <em>na palma da sua mão</em></h1>
+                <p class="hero-sub">Guarde, gaste e invista com inteligência. O MoneyBox organiza seu dinheiro em caixinhas para você ver seu futuro crescer.</p>
+                <ul class="beneficios">
+                    <li>★ Controle seu futuro</li>
+                    <li>★ Simplifique seus gastos</li>
+                    <li>★ Gestão financeira fácil</li>
+                    <li>★ Invista com segurança</li>
+                </ul>
+                <div class="hero-acoes">
+                    <a href="cadastro.html" class="btn btn-primario">Criar uma conta</a>
+                    <a href="login.html" class="btn btn-claro">Já tenho conta</a>
+                </div>
+                <p class="cadastro-link">Novo no MoneyBox? <a href="cadastro.html">CADASTRE-SE</a></p>
+            </div>
+            <div class="hero-visual entrar-hero" style="animation-delay:.15s">
+                <img src="assets/img/ilustracao-cofre.svg" alt="Caixa MoneyBox com moedas e folhas brotando" class="flutuar">
+                <div class="mini-card mini-card-1">
+                    <small>Cofrinho Viagem</small>
+                    <strong>R$ 3.240,00</strong>
+                    <div class="barra"><span style="width:72%"></span></div>
+                </div>
+                <div class="mini-card mini-card-2">
+                    <small>Rendimento do mês</small>
+                    <strong class="positivo">+ R$ 48,90</strong>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Números ===== -->
+    <section class="numeros">
+        <div class="container numeros-inner">
+            <div><strong data-contar="2500000" data-sufixo="+">0</strong><span>clientes</span></div>
+            <div><strong data-contar="0" data-prefixo="R$ ">R$ 0</strong><span>de tarifa mensal</span></div>
+            <div><strong data-contar="102" data-sufixo="% do CDI">0</strong><span>nos cofrinhos</span></div>
+            <div><strong data-contar="24" data-sufixo="h">0</strong><span>Pix todos os dias</span></div>
+        </div>
+    </section>
+
+    <!-- ===== Recursos ===== -->
+    <section class="secao" id="recursos">
+        <div class="container">
+            <h2 class="titulo-secao revelar">Tudo o que você precisa em um só app</h2>
+            <p class="sub-secao revelar">Feito para quem quer cuidar do dinheiro sem complicação.</p>
+            <div class="grade-recursos">
+                <article class="recurso revelar">
+                    <img src="assets/img/ilustracao-pix.svg" alt="">
+                    <h3>Pix e transferências</h3>
+                    <p>Envie e receba na hora, 24h por dia, sem pagar nada por isso.</p>
+                </article>
+                <article class="recurso revelar">
+                    <img src="assets/img/ilustracao-metas.svg" alt="">
+                    <h3>Cofrinhos com metas</h3>
+                    <p>Separe o dinheiro por objetivo e acompanhe cada meta crescendo.</p>
+                </article>
+                <article class="recurso revelar">
+                    <img src="assets/img/ilustracao-seguranca.svg" alt="">
+                    <h3>Segurança de verdade</h3>
+                    <p>Bloqueie o cartão em um toque e receba alertas de cada movimentação.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Como funciona ===== -->
+    <section class="secao secao-verde" id="como-funciona">
+        <div class="container">
+            <h2 class="titulo-secao revelar">Comece em 3 passos</h2>
+            <ol class="passos">
+                <li class="revelar"><span>1</span><h3>Cadastre-se</h3><p>Preencha seus dados em menos de 2 minutos.</p></li>
+                <li class="revelar"><span>2</span><h3>Crie suas caixinhas</h3><p>Defina metas: viagem, reserva, carro novo…</p></li>
+                <li class="revelar"><span>3</span><h3>Veja crescer</h3><p>Acompanhe saldo, gastos e rendimentos em tempo real.</p></li>
+            </ol>
+        </div>
+    </section>
+
+    <!-- ===== Simulador ===== -->
+    <section class="secao" id="simulador">
+        <div class="container simulador">
+            <div class="revelar">
+                <h2 class="titulo-secao alinhar-esq">Quanto você pode juntar?</h2>
+                <p class="sub-secao alinhar-esq">Mova os controles e veja seu dinheiro rendendo no cofrinho MoneyBox (simulação com rendimento de 0,9% ao mês).</p>
+                <div class="campo">
+                    <label for="sim-valor">Guardando por mês: <b id="sim-valor-txt">R$ 300</b></label>
+                    <input type="range" id="sim-valor" min="50" max="3000" step="50" value="300">
+                </div>
+                <div class="campo">
+                    <label for="sim-meses">Durante: <b id="sim-meses-txt">24 meses</b></label>
+                    <input type="range" id="sim-meses" min="3" max="120" step="1" value="24">
+                </div>
+            </div>
+            <div class="sim-resultado revelar">
+                <small>Você teria aproximadamente</small>
+                <strong id="sim-total">R$ 0,00</strong>
+                <div class="sim-detalhe">
+                    <div><small>Você guardou</small><b id="sim-investido">R$ 0,00</b></div>
+                    <div><small>Rendimento</small><b id="sim-juros" class="positivo">R$ 0,00</b></div>
+                </div>
+                <a href="cadastro.html" class="btn btn-claro btn-bloco">Quero começar agora</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Cartão ===== -->
+    <section class="secao secao-escura" id="cartao">
+        <div class="container cartao-sec">
+            <div class="cartao-3d revelar" id="cartao-3d">
+                <img src="assets/img/cartao-moneybox.svg" alt="Cartão MoneyBox">
+            </div>
+            <div class="revelar">
+                <h2>O cartão que cresce com você</h2>
+                <p>Sem anuidade, com cashback que cai direto no seu cofrinho. Débito e crédito no mesmo cartão, e uma versão virtual para compras online.</p>
+                <ul class="lista-check">
+                    <li>Zero anuidade, para sempre</li>
+                    <li>1% de cashback em todas as compras</li>
+                    <li>Cartão virtual na hora</li>
+                    <li>Bloqueio e desbloqueio pelo app</li>
+                </ul>
+                <a href="cadastro.html" class="btn btn-claro">Pedir meu cartão</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section class="secao" id="faq">
+        <div class="container faq">
+            <h2 class="titulo-secao revelar">Dúvidas frequentes</h2>
+            <details class="revelar"><summary>O MoneyBox cobra alguma tarifa?</summary><p>Não. Conta, Pix, transferências e cartão de débito são gratuitos.</p></details>
+            <details class="revelar"><summary>O que são os cofrinhos?</summary><p>São caixinhas onde você separa o dinheiro por objetivo. Ele continua rendendo e você pode resgatar quando quiser.</p></details>
+            <details class="revelar"><summary>Meu dinheiro está seguro?</summary><p>Sim. Usamos criptografia, autenticação em duas etapas e você controla o cartão direto pelo app.</p></details>
+            <details class="revelar"><summary>Quanto tempo leva para abrir a conta?</summary><p>Menos de 2 minutos. É só clicar em Cadastre-se e preencher seus dados.</p></details>
+        </div>
+    </section>
+
+    <!-- ===== CTA ===== -->
+    <section class="cta">
+        <div class="container cta-inner revelar">
+            <h2>Sua caixinha do futuro começa hoje</h2>
+            <p>Abra sua conta grátis e comece a guardar ainda hoje.</p>
+            <a href="cadastro.html" class="btn btn-claro">Cadastre-se grátis</a>
+        </div>
+    </section>
+</main>
+
+<footer class="rodape">
+    <div class="container rodape-inner">
+        <div>
+            <a href="index.html" class="logo-link logo-branco">
+                <img src="assets/img/icone-moneybox.svg" alt="">
+                <span>MONEYBOX</span>
+            </a>
+            <p>Controle financeiro na palma da sua mão.</p>
+        </div>
+        <nav>
+            <a href="#recursos">Recursos</a>
+            <a href="#simulador">Simulador</a>
+            <a href="login.html">Entrar</a>
+            <a href="cadastro.html">Cadastre-se</a>
+        </nav>
+        <small>© <span id="ano"></span> MoneyBox · Projeto demonstrativo, sem operações financeiras reais.</small>
+    </div>
+</footer>
+
+<script src="assets/js/site.js"></script>
+</body>
+</html>

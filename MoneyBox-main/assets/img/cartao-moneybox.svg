@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 214" role="img" aria-label="Cartão MoneyBox">
+  <defs>
+    <linearGradient id="c-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1f5a1f"/>
+      <stop offset=".6" stop-color="#2f7d32"/>
+      <stop offset="1" stop-color="#7ccf55"/>
+    </linearGradient>
+    <linearGradient id="c-chip" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffe17a"/>
+      <stop offset="1" stop-color="#d9a400"/>
+    </linearGradient>
+  </defs>
+  <rect width="340" height="214" rx="18" fill="url(#c-bg)"/>
+  <!-- folhas decorativas -->
+  <path d="M250 214c10-70 40-110 90-130v130z" fill="#ffffff" opacity=".08"/>
+  <path d="M290 214c0-50 20-86 50-100v100z" fill="#ffffff" opacity=".08"/>
+  <circle cx="300" cy="30" r="80" fill="#ffffff" opacity=".05"/>
+  <!-- marca -->
+  <g transform="translate(22 20)">
+    <path d="M0 14l13-3 13 3-13 4z" fill="#ffffff" opacity=".85"/>
+    <path d="M0 16l13 4 13-4v12l-13 5-13-5z" fill="#ffffff"/>
+    <path d="M12 12c-1-5-3-8-6-9 2 2 4 5 4 9zM14 12c1-5 4-8 8-10-3 3-5 6-5 10z" fill="#c8f59f"/>
+    <text x="34" y="27" font-family="Arial Black, Arial" font-weight="900" font-size="15" fill="#ffffff" letter-spacing="1">MONEYBOX</text>
+  </g>
+  <!-- chip -->
+  <rect x="24" y="78" width="44" height="34" rx="6" fill="url(#c-chip)"/>
+  <path d="M24 95h44M46 78v34M34 78v8M58 104v8" stroke="#b37400" stroke-width="1.5" fill="none"/>
+  <!-- contactless -->
+  <g fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" opacity=".85">
+    <path d="M84 88a12 12 0 0 1 0 14"/>
+    <path d="M91 83a20 20 0 0 1 0 24"/>
+    <path d="M98 78a28 28 0 0 1 0 34"/>
+  </g>
+  <!-- bandeira fictícia -->
+  <g transform="translate(270 20)">
+    <circle cx="12" cy="12" r="14" fill="#9be26a"/>
+    <circle cx="30" cy="12" r="14" fill="#ffe17a" opacity=".9"/>
+  </g>
+</svg>

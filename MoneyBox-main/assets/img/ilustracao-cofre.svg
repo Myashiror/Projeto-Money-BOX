@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 360" role="img" aria-label="Caixa MoneyBox com moedas brotando">
+  <defs>
+    <linearGradient id="g-box" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2f7d32"/>
+      <stop offset="1" stop-color="#1f5a1f"/>
+    </linearGradient>
+    <linearGradient id="g-coin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffe17a"/>
+      <stop offset="1" stop-color="#f2b705"/>
+    </linearGradient>
+    <radialGradient id="g-glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#c8f59f" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#c8f59f" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="210" cy="170" rx="190" ry="160" fill="url(#g-glow)"/>
+  <ellipse cx="210" cy="330" rx="130" ry="14" fill="#1f5a1f" opacity=".15"/>
+
+  <!-- folhas -->
+  <path d="M205 160c-6-40-30-70-62-84 26 24 40 52 44 84z" fill="#5fb84a"/>
+  <path d="M215 160c8-46 36-74 74-86-30 22-48 52-54 86z" fill="#7ccf55"/>
+  <path d="M208 160c-2-34 0-66 6-96 6 30 6 62 2 96z" fill="#9be26a"/>
+  <path d="M200 162c-20-20-44-30-70-30 24 8 44 18 60 34z" fill="#4aa23c"/>
+
+  <!-- moedas -->
+  <g class="coin">
+    <circle cx="120" cy="70" r="26" fill="url(#g-coin)" stroke="#d99a00" stroke-width="3"/>
+    <text x="120" y="80" text-anchor="middle" font-family="Arial Black, Arial" font-weight="900" font-size="28" fill="#b37400">$</text>
+  </g>
+  <g class="coin">
+    <circle cx="300" cy="52" r="20" fill="url(#g-coin)" stroke="#d99a00" stroke-width="3"/>
+    <text x="300" y="60" text-anchor="middle" font-family="Arial Black, Arial" font-weight="900" font-size="22" fill="#b37400">$</text>
+  </g>
+  <g class="coin">
+    <circle cx="340" cy="130" r="15" fill="url(#g-coin)" stroke="#d99a00" stroke-width="2.5"/>
+    <text x="340" y="137" text-anchor="middle" font-family="Arial Black, Arial" font-weight="900" font-size="17" fill="#b37400">$</text>
+  </g>
+
+  <!-- caixa -->
+  <path d="M90 180l120-30 120 30-120 34z" fill="#3c8f3c"/>
+  <path d="M90 180l120 34v116l-120-34z" fill="url(#g-box)"/>
+  <path d="M330 180l-120 34v116l120-34z" fill="#174a17"/>
+  <path d="M90 200l120 34 120-34" fill="none" stroke="#ffffff" stroke-width="7" stroke-linejoin="round"/>
+  <!-- etiqueta -->
+  <rect x="126" y="250" width="66" height="34" rx="8" transform="skewY(16) translate(0 -46)" fill="#ffffff" opacity=".95"/>
+  <text x="159" y="232" text-anchor="middle" font-family="Arial Black, Arial" font-weight="900" font-size="18" fill="#1f5a1f" transform="skewY(16) translate(0 -46)">MB</text>
+
+  <!-- brilhos -->
+  <g fill="#ffffff">
+    <path d="M60 120l4 10 10 4-10 4-4 10-4-10-10-4 10-4z"/>
+    <path d="M370 220l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/>
+  </g>
+</svg>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entrar — MoneyBox</title>
+    <link rel="icon" href="assets/img/icone-moneybox.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<div class="auth">
+    <aside class="auth-lado">
+        <a href="index.html" class="logo-link">
+            <img src="assets/img/icone-moneybox.svg" alt="">
+            <span>MONEYBOX</span>
+        </a>
+        <img src="assets/img/cartao-moneybox.svg" alt="" class="ilustra flutuar" style="border-radius:18px;box-shadow:0 30px 60px rgba(0,0,0,.35)">
+        <div>
+            <h2>Que bom te ver de novo!</h2>
+            <p>Seus cofrinhos continuaram rendendo enquanto você estava fora.</p>
+        </div>
+    </aside>
+
+    <main class="auth-form-area">
+        <div class="auth-form">
+            <a href="index.html" class="voltar">← Voltar ao site</a>
+            <img src="assets/img/logo-moneybox.png" alt="MoneyBox" class="logo-form">
+            <form id="form-login" novalidate>
+                <h1>Entrar</h1>
+                <p class="sub">Acesse sua conta MoneyBox.</p>
+                <div class="campo">
+                    <label for="login-email">E-mail</label>
+                    <input id="login-email" type="email" autocomplete="email" placeholder="voce@email.com">
+                    <span class="erro"></span>
+                </div>
+                <div class="campo">
+                    <label for="login-senha">Senha</label>
+                    <div class="campo-senha">
+                        <input id="login-senha" type="password" autocomplete="current-password">
+                        <button type="button" class="ver-senha" aria-label="Mostrar senha">👁</button>
+                    </div>
+                    <span class="erro"></span>
+                </div>
+                <button type="submit" class="btn btn-primario btn-bloco">Entrar</button>
+                <p class="trocar-auth">Novo no MoneyBox? <a href="cadastro.html">CADASTRE-SE</a></p>
+                <div class="dica-demo">
+                    💡 Quer só testar? Use a conta demonstração:<br>
+                    <b>demo@moneybox.com</b> · senha <b>123456</b>
+                    <button type="button" class="btn btn-fantasma" id="usar-demo" style="padding:.3em .8em;margin-top:.4rem">Preencher automaticamente</button>
+                </div>
+            </form>
+        </div>
+    </main>
+</div>
+
+<script src="assets/js/storage.js"></script>
+<script src="assets/js/auth.js"></script>
+</body>
+</html>
