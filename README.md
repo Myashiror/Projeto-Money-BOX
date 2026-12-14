@@ -1,79 +1,110 @@
-# MoneyBox
+<h1 align="center">
+  <img src="assets/img/icone-moneybox.svg" width="56" alt=""><br>
+  MoneyBox
+</h1>
 
-**Controle financeiro na palma da sua mão.**
+<p align="center">
+  <b>Controle financeiro na palma da sua mão.</b><br>
+  Site institucional + aplicativo de banco digital, feitos com HTML, CSS e JavaScript puro.
+</p>
 
-MoneyBox é um site + aplicativo bancário **demonstrativo** feito com HTML, CSS e JavaScript puro (sem frameworks, sem servidor). Tem página institucional, cadastro em etapas, login e um app bancário interativo com saldo, Pix, transferências, boletos, cofrinhos (metas de economia) e cartão.
+<p align="center">
+  <a href="https://myashiror.github.io/Projeto-Money-BOX/"><b>🔗 Ver demonstração ao vivo</b></a>
+</p>
 
-> ⚠️ Projeto de estudo: nenhuma operação financeira é real. Os dados ficam salvos só no `localStorage` do seu navegador.
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/responsivo-mobile%20first-2f7d32?style=flat" alt="Responsivo">
+  <img src="https://img.shields.io/badge/dependências-zero-1f5a1f?style=flat" alt="Zero dependências">
+</p>
 
-## Como usar
+<p align="center">
+  <img src="docs/img/home.png" alt="Página inicial do MoneyBox" width="900">
+</p>
 
-1. Baixe ou clone o repositório.
-2. Abra o arquivo `index.html` no navegador (duplo clique já funciona).
-3. Clique em **Cadastre-se** para criar sua conta, ou em **Entrar** e use a conta de demonstração:
-   - E-mail: `demo@moneybox.com`
-   - Senha: `123456`
+---
 
-## Páginas
+## Sobre o projeto
 
-| Arquivo | O que é |
+O **MoneyBox** é um banco digital fictício. O projeto começou como uma tela de apresentação estática e virou uma experiência completa: a pessoa conhece o produto no site, cria a conta num cadastro em etapas e usa um app bancário funcional, com saldo, Pix, cofrinhos e cartão.
+
+Tudo roda no navegador, sem framework e sem servidor. Os dados ficam no `localStorage`, que faz o papel de um back-end simulado.
+
+> **Teste rápido:** em **Entrar**, use `demo@moneybox.com` com a senha `123456`. Ou crie a sua própria conta em **Cadastre-se**.
+
+## Telas
+
+| Aplicativo (desktop) | Cadastro em etapas |
 |---|---|
-| `index.html` | Site institucional: hero, recursos, passo a passo, simulador de economia, cartão 3D, FAQ |
-| `cadastro.html` | Cadastro em 3 etapas com validação (CPF, idade, e-mail, celular, força da senha) |
-| `login.html` | Login, com botão para preencher a conta demo |
-| `app.html` | Aplicativo bancário (só abre com sessão ativa) |
+| <img src="docs/img/app.png" alt="Painel do app bancário"> | <img src="docs/img/cadastro.png" alt="Tela de cadastro"> |
 
-## O que dá para fazer no app
+<p align="center">
+  <img src="docs/img/mobile.png" alt="App no celular: início, cofrinhos e cartão" width="900"><br>
+  <sub>No celular o app ganha menu inferior e janelas que sobem de baixo, como num app nativo.</sub>
+</p>
 
-- **Início:** saldo (com botão de ocultar valores), entradas/saídas dos últimos 30 dias, gráfico de gastos por categoria, últimas movimentações e resumo dos cofrinhos.
-- **Pix:** contatos recentes, chave, valor, confirmação e comprovante.
-- **Transferir (TED), Pagar boleto** (com leitura de boleto de exemplo), **Depositar** (gera Pix de cobrança e simula o recebimento) e **Recarga de celular**.
-- **Cofrinhos:** criar metas com ícone, guardar, resgatar e excluir; aviso quando a meta é atingida.
-- **Cartão:** cartão que vira ao clicar, mostrar/copiar dados, fatura e limite, pagar fatura, simular compra, bloquear, compras online e aproximação.
-- **Extrato:** filtros (todas/entradas/saídas) e busca, agrupado por dia.
-- **Perfil:** dados da conta, copiar chave Pix, reiniciar a demonstração e sair.
-- Notificações, comprovantes com código de autenticação, layout responsivo (no celular vira app com menu inferior e telas que sobem de baixo).
+## Funcionalidades
+
+**Site institucional**
+- Hero animado, seção de recursos e passo a passo
+- Simulador de economia com juros compostos, que atualiza enquanto você mexe nos controles
+- Cartão 3D que acompanha o mouse, perguntas frequentes em acordeão e animações ao rolar a página
+
+**Cadastro e login**
+- Cadastro em 3 etapas com barra de progresso
+- Validação de CPF pelos dígitos verificadores, idade mínima, e-mail único e celular
+- Máscaras de CPF e telefone e medidor de força da senha
+- Sessão salva no navegador: o app só abre para quem está logado
+
+**Aplicativo bancário**
+- **Início:** saldo com botão para ocultar valores, entradas e saídas dos últimos 30 dias, gráfico de gastos por categoria e últimas movimentações
+- **Pix:** contatos recentes, tela de confirmação e comprovante com código de autenticação
+- **Transferência (TED), pagamento de boleto, depósito com QR Code e recarga de celular**
+- **Cofrinhos:** metas com ícone e barra de progresso, guardar e resgatar dinheiro, aviso quando a meta é atingida
+- **Cartão:** vira com um clique para mostrar o verso, revela e copia o número, mostra fatura e limite, simula compras e permite bloquear o cartão
+- **Extrato:** filtros por entrada e saída, busca e agrupamento por dia
+- **Notificações e perfil:** central de notificações, chave Pix, reiniciar a demonstração e sair
+
+## O que este projeto demonstra
+
+- **JavaScript sem bibliotecas:** navegação entre telas por `hash` (estilo SPA), telas desenhadas a partir do estado e fluxos de várias etapas (formulário → confirmação → comprovante)
+- **Camada de dados isolada** ([`storage.js`](assets/js/storage.js)): cadastro, sessão e persistência num só módulo, fácil de trocar por uma API real
+- **Validação de formulários de verdade:** algoritmo de CPF, máscaras de entrada e mensagens de erro em cada campo
+- **CSS organizado com variáveis de design** (cores, raios, sombras), Grid e Flexbox, e layout que se adapta do desktop ao celular
+- **Acessibilidade:** HTML semântico, atributos `aria`, foco visível, navegação por teclado (Esc fecha janelas, Enter avança etapas) e respeito a `prefers-reduced-motion`
+- **Identidade visual própria:** ícone, ilustrações e cartão desenhados em SVG a partir do logo do MoneyBox
+- **Segurança básica no front-end:** todo texto digitado pelo usuário é escapado antes de aparecer na tela
+
+## Como rodar
+
+Não precisa instalar nada.
+
+```bash
+git clone https://github.com/Myashiror/Projeto-Money-BOX.git
+```
+
+Depois abra o `index.html` no navegador.
 
 ## Estrutura
 
 ```
-MoneyBox/
-├── index.html
-├── cadastro.html
-├── login.html
-├── app.html
-└── assets/
-    ├── css/
-    │   ├── base.css      # cores, botões, formulários (compartilhado)
-    │   ├── site.css      # site institucional + cadastro/login
-    │   └── app.css       # aplicativo bancário
-    ├── js/
-    │   ├── storage.js    # "backend" simulado com localStorage
-    │   ├── site.js       # menu, animações, simulador, cartão 3D
-    │   ├── auth.js       # cadastro e login
-    │   └── app.js        # telas e operações do app
-    └── img/
-        ├── logo-moneybox.png
-        ├── fundo-moneybox.png
-        ├── icone-moneybox.svg
-        ├── ilustracao-cofre.svg
-        ├── ilustracao-pix.svg
-        ├── ilustracao-metas.svg
-        ├── ilustracao-seguranca.svg
-        └── cartao-moneybox.svg
+├── index.html          # site institucional
+├── cadastro.html       # cadastro em 3 etapas
+├── login.html          # login
+├── app.html            # aplicativo bancário
+├── assets/
+│   ├── css/            # base.css (design), site.css, app.css
+│   ├── js/             # storage.js (dados), site.js, auth.js, app.js
+│   └── img/            # logo, fundo e ilustrações SVG
+└── docs/img/           # capturas de tela deste README
 ```
 
-## Tecnologias
+## Aviso
 
-- HTML5
-- CSS3 (Grid, Flexbox, animações, responsivo)
-- JavaScript (sem bibliotecas)
-- Fonte Poppins (Google Fonts)
+Projeto de estudo e portfólio. O MoneyBox não é um banco real e nenhuma operação movimenta dinheiro. As senhas são salvas no navegador apenas de forma simplificada, como demonstração.
 
-## Contribuindo
+## Autor
 
-Contribuições são bem-vindas! Abra um pull request.
-
----
-
-Divirta-se explorando o MoneyBox! 🌱
+Feito por **Leonardo Barros**. [GitHub](https://github.com/Myashiror)
